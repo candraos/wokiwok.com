@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #efe6d6;
+    background-attachment: fixed;
+  }
+
+  * {
+    border-color: rgba(23, 20, 17, 0.08);
+  }
+
+  ::selection {
+    background: rgba(209, 181, 117, 0.45);
+    color: #171411;
+  }
+
+  a,
+  button,
+  input,
+  textarea {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer utilities {
+  .text-shadow-soft {
+    text-shadow: 0 8px 30px rgba(0, 0, 0, 0.28);
+  }
+}
