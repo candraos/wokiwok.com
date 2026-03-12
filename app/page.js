@@ -69,12 +69,19 @@ export default function HomePage() {
               delivered through Foody and Wolt. WokiWok brings classic Asian
               comfort food and house favorites together under one roof.
             </p>
-            <div className="mt-8 flex flex-wrap gap-4">
+            <div className="mt-8 flex flex-col items-start gap-4">
               <Link
                 href="/wok-menu"
                 className="inline-flex items-center gap-2 rounded-full bg-ember px-6 py-3 text-sm font-semibold uppercase tracking-[0.18em] text-paper transition hover:bg-paper hover:text-ink"
               >
                 View wok menu
+                <ArrowRightIcon className="h-4 w-4" />
+              </Link>
+              <Link
+                href="/sushi-menu"
+                className="inline-flex items-center gap-2 rounded-full bg-gold px-6 py-3 text-sm font-semibold uppercase tracking-[0.18em] text-ink transition hover:bg-paper"
+              >
+                View sushi menu
                 <ArrowRightIcon className="h-4 w-4" />
               </Link>
               <a
@@ -167,17 +174,17 @@ export default function HomePage() {
 
       <section id="about" className="py-20 sm:py-24">
         <div className="container grid gap-12 lg:grid-cols-[0.95fr,1.05fr] lg:items-center">
-          <div className="relative">
+          <div className="relative left-1/2 w-screen -translate-x-1/2 sm:left-auto sm:w-auto sm:translate-x-0">
             <div className="absolute -left-6 -top-8 hidden h-28 w-28 rounded-full bg-gold/20 blur-2xl sm:block" />
             <div className="absolute -right-6 bottom-8 hidden h-24 w-24 rounded-full bg-ember/10 blur-2xl sm:block" />
-            <div className="relative overflow-hidden rounded-[2rem] border border-ink/10 bg-white p-3 shadow-soft">
-              <div className="relative aspect-[4/5] overflow-hidden rounded-[1.5rem]">
+            <div className="relative overflow-hidden sm:rounded-[2rem] sm:w-full">
+              <div className="relative aspect-[4/3] overflow-hidden sm:aspect-[4/5] sm:rounded-[1.5rem]">
                 <Image
                   src={aboutStory.image}
                   alt="WokiWok interior and food styling"
                   fill
                   className="object-cover"
-                  sizes="(max-width: 1024px) 100vw, 42vw"
+                  sizes="w-full"
                 />
               </div>
             </div>

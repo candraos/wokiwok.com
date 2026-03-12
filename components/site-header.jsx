@@ -31,7 +31,7 @@ export default function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 border-b border-gold/[0.15] bg-paper/90 backdrop-blur">
       <div className="container flex items-center justify-between gap-4 py-3">
-        <Link href="/" className="flex items-center gap-3">
+        <Link href="/" className="flex items-center">
           <div className="relative h-14 w-14 overflow-hidden rounded-2xl border border-ink/10 bg-white shadow-sm">
             <Image
               src="/image/wokiwok-logo.jpg"
@@ -41,12 +41,6 @@ export default function SiteHeader() {
               sizes="56px"
               priority
             />
-          </div>
-          <div>
-            <p className="font-display text-2xl text-ink">{siteMeta.name}</p>
-            <p className="text-xs uppercase tracking-[0.26em] text-ink/[0.45]">
-              Asian Food Paralimni
-            </p>
           </div>
         </Link>
 

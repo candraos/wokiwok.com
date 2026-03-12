@@ -94,11 +94,11 @@ export default function SushiMenuPage({ sections }) {
 
   return (
     <>
-      <PageHero
+      {/* <PageHero
         eyebrow="Sushi menu"
         title="The full WokiWok sushi menu."
         image="/image/sushi/sushi/sushi%20photos%202025-18-min.png"
-      />
+      /> */}
 
      
 

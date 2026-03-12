@@ -1,5 +1,5 @@
 import localFont from "next/font/local";
-import { Bellefair, Roboto } from "next/font/google";
+import { Roboto, Source_Sans_3 } from "next/font/google";
 
 import SiteFooter from "@/components/site-footer";
 import SiteHeader from "@/components/site-header";
@@ -7,10 +7,10 @@ import { siteMeta } from "@/data/site-content";
 
 import "./globals.css";
 
-const displayFont = Bellefair({
+const displayFont = Source_Sans_3({
   subsets: ["latin"],
   variable: "--font-display",
-  weight: "400",
+  weight: ["400", "600", "700"],
 });
 
 const bodyFont = Roboto({

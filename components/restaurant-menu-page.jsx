@@ -18,11 +18,11 @@ export default function RestaurantMenuPage({
 
   return (
     <>
-      <PageHero
+      {/* <PageHero
         eyebrow={eyebrow}
         title={title}
         image={image}
-      />
+      /> */}
 
       
 
