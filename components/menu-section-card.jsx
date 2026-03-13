@@ -4,7 +4,7 @@ export default function MenuSectionCard({ section, reverse = false }) {
   return (
     <section
       id={section.id}
-      className="scroll-mt-28 rounded-[2rem]  bg-white/80 p-5 shadow-soft backdrop-blur sm:p-0"
+      className="scroll-mt-28 rounded-[2rem]  bg-white/80 p-5 shadow-soft backdrop-blur pt-0"
     >
       <div
         className={`grid gap-8 lg:grid-cols-[0.9fr,1.1fr] lg:items-start ${
@@ -18,7 +18,7 @@ export default function MenuSectionCard({ section, reverse = false }) {
               src={section.image}
               alt={section.title}
               fill
-              className="object-cover w-full"
+              className="object-cover w-full max-h-64"
               sizes="(max-width: 1024px) 100vw, 40vw"
             />
           </div>

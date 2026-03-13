@@ -61,14 +61,9 @@ export default function HomePage() {
           <div className="max-w-3xl">
             <p className="font-accent text-3xl text-gold sm:text-4xl">WokiWok</p>
             <h1 className="mt-4 font-display text-5xl leading-tight text-paper text-shadow-soft sm:text-6xl lg:text-7xl">
-              Asian cuisine in Paralimni, built for flavor, comfort, and fast
-              takeaway.
+            Asian fusion cuisine
             </h1>
-            <p className="mt-6 max-w-2xl text-lg leading-8 text-paper/[0.78]">
-              Order directly, pick up in store, or get your favorite dishes
-              delivered through Foody and Wolt. WokiWok brings classic Asian
-              comfort food and house favorites together under one roof.
-            </p>
+           
             <div className="mt-8 flex flex-col items-start gap-4">
               <Link
                 href="/wok-menu"

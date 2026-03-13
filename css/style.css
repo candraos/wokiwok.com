@@ -303,7 +303,7 @@ a[type="button"] {
     /* font-family: Karate; */
 }
 
-.font-karate,.menu-title{
+.font-karate{
     font-family: Karate !important;
 }
 
@@ -313,8 +313,8 @@ a[type="button"] {
 
 .text-title {
     /* font-family: var(--font-1) */
-    font-family: Karate;
-    /* font-family: 'Source Sans Pro', sans-serif; */
+    /* font-family: Karate; */
+    font-family: 'Source Sans Pro', sans-serif;
 
 }
 
