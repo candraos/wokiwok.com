@@ -168,7 +168,7 @@ export default function HomePage() {
       </HeroSlideshow>
 
       <section id="about" className="py-20 sm:py-24">
-        <div className="container grid gap-12 lg:grid-cols-[0.95fr,1.05fr] lg:items-center">
+        <div className="container grid gap-12 lg:grid-cols-[0.95fr,1.05fr] lg:items-center p-0">
           <div className="relative left-1/2 w-screen -translate-x-1/2 sm:left-auto sm:w-auto sm:translate-x-0">
             <div className="absolute -left-6 -top-8 hidden h-28 w-28 rounded-full bg-gold/20 blur-2xl sm:block" />
             <div className="absolute -right-6 bottom-8 hidden h-24 w-24 rounded-full bg-ember/10 blur-2xl sm:block" />
@@ -185,7 +185,7 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div>
+          <div className="px-3">
             <SectionHeading
               eyebrow={aboutStory.eyebrow}
               title={aboutStory.title}

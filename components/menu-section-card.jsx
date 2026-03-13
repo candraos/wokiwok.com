@@ -7,18 +7,18 @@ export default function MenuSectionCard({ section, reverse = false }) {
       className="scroll-mt-28 rounded-[2rem]  bg-white/80 p-5 shadow-soft backdrop-blur pt-0"
     >
       <div
-        className={`grid gap-8 lg:grid-cols-[0.9fr,1.1fr] lg:items-start ${
+        className={`grid gap-x-8 gap-y-0 lg:grid-cols-[0.9fr,1.1fr] lg:items-start ${
           reverse ? "lg:[&>*:first-child]:order-2" : ""
         }`}
       >
         <div className="relative -mx-5 overflow-hidden rounded-t-[1.75rem] sm:mx-0 sm:rounded-[1.75rem]">
           <div className="absolute inset-0 bg-gradient-to-t  via-transparent to-transparent" />
-          <div className="relative aspect-[4/5]">
+          <div className="relative aspect-[7/5] md:aspect-[4/5]">
             <Image
               src={section.image}
               alt={section.title}
               fill
-              className="object-cover w-full max-h-64"
+              className="object-cover w-full max-sm:max-h-64"
               sizes="(max-width: 1024px) 100vw, 40vw"
             />
           </div>

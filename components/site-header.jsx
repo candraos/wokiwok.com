@@ -29,7 +29,7 @@ export default function SiteHeader() {
   }, [pathname]);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-gold/[0.15] bg-paper/90 backdrop-blur">
+    <header className="fixed w-full top-0 z-50 border-b border-gold/[0.15] bg-paper/90 backdrop-blur">
       <div className="container flex items-center justify-between gap-4 py-3">
         <Link href="/" className="flex items-center">
           <div className="relative h-14 w-14 overflow-hidden rounded-2xl border border-ink/10 bg-white shadow-sm">
